@@ -1,0 +1,442 @@
+{
+  "data_auditoria": "2026-12-26T18:35:13.691915",
+  "diretorio_base": "/kaggle/working/ptcg_project",
+  "arquivos": {
+    "total": 64,
+    "card_database.json": {
+      "existe": true,
+      "tamanho_bytes": 838037
+    },
+    "card_database_motor.json": {
+      "existe": true,
+      "tamanho_bytes": 1120121
+    },
+    "attack_database.json": {
+      "existe": true,
+      "tamanho_bytes": 329858
+    },
+    "main.py_encontrados": [
+      "/kaggle/working/ptcg_project/official/sample_submission/sample_submission/sample_submission/main.py"
+    ],
+    "deck.csv_encontrados": [
+      "/kaggle/working/ptcg_project/official/sample_submission/sample_submission/sample_submission/deck.csv"
+    ]
+  },
+  "bancos": {
+    "card_database.json": {
+      "tipo": "list",
+      "total_registros": 1431,
+      "campos_primeiro_registro": [
+        "card_id",
+        "nome",
+        "expansao",
+        "categoria",
+        "tipo",
+        "hp",
+        "estagio_anterior",
+        "fraqueza",
+        "resistencia",
+        "recuo",
+        "ataques",
+        "efeitos"
+      ],
+      "ids_identificados": 1431,
+      "ids_unicos": 1431,
+      "ids_duplicados": [],
+      "categorias": {
+        "Basic Energy": 8,
+        "Special Energy": 17,
+        "Stage 1 Pokémon": 393,
+        "Basic Pokémon": 672,
+        "Stage 2 Pokémon": 131,
+        "Item": 83,
+        "Pokémon Tool": 29,
+        "Supporter": 69,
+        "Stadium": 29
+      },
+      "expansoes": {
+        "SVE": 8,
+        "TWM": 95,
+        "TEF": 68,
+        "SSP": 95,
+        "JTG": 85,
+        "DRI": 178,
+        "BLK": 84,
+        "WHT": 85,
+        "POR": 81,
+        "PROMO": 7,
+        "ASC": 124,
+        "SFA": 34,
+        "SCR": 53,
+        "SVP": 2,
+        "PRE": 28,
+        "MEG": 126,
+        "PFL": 94,
+        "null": 8,
+        "SVI": 11,
+        "PAL": 1,
+        "CRI": 83,
+        "PBL": 81
+      },
+      "tipos": {
+        "{G}": 172,
+        "{R}": 118,
+        "{W}": 160,
+        "{L}": 88,
+        "{P}": 164,
+        "{F}": 134,
+        "{D}": 139,
+        "{M}": 83,
+        "{C}": 119,
+        "{A}{A}": 1,
+        "{A}": 2,
+        "{Team Rocket}{Team Rocket}": 1,
+        "{C}{C}{C}": 1,
+        "{N}": 39,
+        "null": 210
+      },
+      "campos_ausentes": {}
+    },
+    "card_database_motor.json": {
+      "tipo": "list",
+      "total_registros": 1431,
+      "campos_primeiro_registro": [
+        "cardId",
+        "name",
+        "cardType",
+        "retreatCost",
+        "hp",
+        "weakness",
+        "resistance",
+        "energyType",
+        "basic",
+        "stage1",
+        "stage2",
+        "ex",
+        "megaEx",
+        "tera",
+        "aceSpec",
+        "evolvesFrom",
+        "skills",
+        "attacks",
+        "ataques_detalhados"
+      ]
+    },
+    "attack_database.json": {
+      "tipo": "list",
+      "total_registros": 1755,
+      "campos_primeiro_registro": [
+        "attackId",
+        "name",
+        "text",
+        "damage",
+        "energies"
+      ],
+      "total_ataques": 1755
+    },
+    "ataques_extraidos_do_banco_principal": {
+      "total": 2038,
+      "cartas_com_ataques": 1204,
+      "sem_nome": 0,
+      "sem_efeito": 594
+    }
+  },
+  "comparacoes": {
+    "card_database_motor.json": {
+      "total_ids": 1431,
+      "em_comum_com_principal": 1431,
+      "somente_no_principal": [],
+      "somente_no_motor": []
+    }
+  },
+  "kyogre": {
+    "encontrado": true,
+    "dados": {
+      "card_id": 721,
+      "nome": "Kyogre",
+      "expansao": "MEG",
+      "categoria": "Basic Pokémon",
+      "tipo": "{W}",
+      "hp": 150.0,
+      "estagio_anterior": null,
+      "fraqueza": "{L}",
+      "resistencia": null,
+      "recuo": "3.0",
+      "ataques": [
+        {
+          "nome": "Riptide",
+          "custo": "{W}",
+          "dano": "20×",
+          "efeito": "This attack does 20 damage for each Basic {W} Energy card in your discard pile. Then, shuffle those cards into your deck."
+        },
+        {
+          "nome": "Swirling Waves",
+          "custo": "{W}{W}●",
+          "dano": "130",
+          "efeito": "Discard 2 Energy from this Pokémon."
+        }
+      ],
+      "efeitos": []
+    },
+    "ataques": [
+      {
+        "nome": "Riptide",
+        "custo": "{W}",
+        "dano": "20×",
+        "efeito": "This attack does 20 damage for each Basic {W} Energy card in your discard pile. Then, shuffle those cards into your deck."
+      },
+      {
+        "nome": "Swirling Waves",
+        "custo": "{W}{W}●",
+        "dano": "130",
+        "efeito": "Discard 2 Energy from this Pokémon."
+      }
+    ],
+    "efeitos": []
+  },
+  "csv_oficiais": {
+    "official/EN_Card_Data_R2_full.csv": {
+      "linhas": 2273,
+      "colunas": [
+        "Card ID",
+        "Card Name",
+        "Expansion",
+        "Collection No.",
+        "Stage (Pokémon)/Type (Energy and Trainer)",
+        "Rule",
+        "Category",
+        "Previous stage",
+        "HP",
+        "Type",
+        "Weakness",
+        "Resistance (Type)",
+        "Retreat",
+        "Move Name",
+        "Cost",
+        "Damage",
+        "Effect Explanation",
+        "Species"
+      ],
+      "encoding": "utf-8-sig",
+      "amostra": [
+        {
+          "Card ID": "1",
+          "Card Name": "Basic {G} Energy",
+          "Expansion": "SVE",
+          "Collection No.": "1",
+          "Stage (Pokémon)/Type (Energy and Trainer)": "Basic Energy",
+          "Rule": "n/a",
+          "Category": "n/a",
+          "Previous stage": "n/a",
+          "HP": "n/a",
+          "Type": "{G}",
+          "Weakness": "",
+          "Resistance (Type)": "",
+          "Retreat": "n/a",
+          "Move Name": "",
+          "Cost": "n/a",
+          "Damage": "n/a",
+          "Effect Explanation": "",
+          "Species": "n/a"
+        },
+        {
+          "Card ID": "2",
+          "Card Name": "Basic {R} Energy",
+          "Expansion": "SVE",
+          "Collection No.": "2",
+          "Stage (Pokémon)/Type (Energy and Trainer)": "Basic Energy",
+          "Rule": "n/a",
+          "Category": "n/a",
+          "Previous stage": "n/a",
+          "HP": "n/a",
+          "Type": "{R}",
+          "Weakness": "",
+          "Resistance (Type)": "",
+          "Retreat": "n/a",
+          "Move Name": "",
+          "Cost": "n/a",
+          "Damage": "n/a",
+          "Effect Explanation": "",
+          "Species": "n/a"
+        }
+      ]
+    },
+    "official/JP_Card_Data_R2_full.csv": {
+      "linhas": 2273,
+      "colunas": [
+        "カード ID",
+        "カード名",
+        "エキスパンションマーク",
+        "コレクション番号",
+        "ポケモンの進化の段階/エネルギー・トレーナーズの種類",
+        "ルール",
+        "カテゴリ",
+        "進化前",
+        "HP",
+        "タイプ",
+        "弱点",
+        "抵抗力",
+        "にげる",
+        "ワザ名",
+        "コスト",
+        "ダメージ",
+        "効果の説明"
+      ],
+      "encoding": "utf-8-sig",
+      "amostra": [
+        {
+          "カード ID": "1",
+          "カード名": "基本【草】エネルギー",
+          "エキスパンションマーク": "",
+          "コレクション番号": "GRA",
+          "ポケモンの進化の段階/エネルギー・トレーナーズの種類": "基本エネルギー",
+          "ルール": "",
+          "カテゴリ": "",
+          "進化前": "",
+          "HP": "",
+          "タイプ": "草",
+          "弱点": "",
+          "抵抗力": "",
+          "にげる": "",
+          "ワザ名": "",
+          "コスト": "",
+          "ダメージ": "",
+          "効果の説明": ""
+        },
+        {
+          "カード ID": "2",
+          "カード名": "基本【炎】エネルギー",
+          "エキスパンションマーク": "",
+          "コレクション番号": "FIR",
+          "ポケモンの進化の段階/エネルギー・トレーナーズの種類": "基本エネルギー",
+          "ルール": "",
+          "カテゴリ": "",
+          "進化前": "",
+          "HP": "",
+          "タイプ": "炎",
+          "弱点": "",
+          "抵抗力": "",
+          "にげる": "",
+          "ワザ名": "",
+          "コスト": "",
+          "ダメージ": "",
+          "効果の説明": ""
+        }
+      ]
+    },
+    "official/sample_submission/sample_submission/sample_submission/deck.csv": {
+      "linhas": 59,
+      "colunas": [
+        "1158"
+      ],
+      "encoding": "utf-8-sig",
+      "amostra": [
+        {
+          "1158": "721"
+        },
+        {
+          "1158": "721"
+        }
+      ]
+    }
+  },
+  "deck": {
+    "encontrado": true,
+    "caminho": "/kaggle/working/ptcg_project/official/sample_submission/sample_submission/sample_submission/deck.csv",
+    "quantidade": 60,
+    "quantidade_esperada": 60,
+    "valido": true,
+    "cartas_inexistentes": [],
+    "duplicidades": {
+      "721": 2,
+      "722": 4,
+      "723": 4,
+      "1145": 4,
+      "1205": 2,
+      "1227": 4,
+      "1235": 4,
+      "3": 35
+    },
+    "ids": [
+      1158,
+      721,
+      721,
+      722,
+      722,
+      722,
+      722,
+      723,
+      723,
+      723,
+      723,
+      1145,
+      1145,
+      1145,
+      1145,
+      1205,
+      1205,
+      1227,
+      1227,
+      1227,
+      1227,
+      1235,
+      1235,
+      1235,
+      1235,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  "ambiente": {
+    "engine_root_existe": true
+  },
+  "problemas": [],
+  "avisos": [],
+  "conclusoes": [
+    "Banco principal contém os 1.431 registros informados.",
+    "Não foram identificados IDs duplicados no banco principal."
+  ],
+  "resumo": {
+    "total_cartas": 1431,
+    "ids_unicos": 1431,
+    "total_ataques": 2038,
+    "kyogre_encontrado": true,
+    "main_encontrado": true,
+    "deck_encontrado": true,
+    "total_problemas": 0,
+    "total_avisos": 0
+  }
+}
